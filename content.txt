@@ -1,0 +1,8 @@
+hello this is home page
+were we are lering about protocol 
+  like http protocol 
+     get 
+     post 
+     put 
+     delete
+sop using this protocol we can apply this http method to every  api
